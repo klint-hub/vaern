@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyhedsbrisen – Værn demo</title>
+<meta name="robots" content="noindex">
+<!-- A fictional news site for App Store screenshots. Every ad slot uses a
+     pattern that Værn's filter lists hide, so the page shows the before/after. -->
+<style>
+  :root { --ink: #16181d; --muted: #5d6270; --line: #e4e6eb; --brand: #c8102e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; color: var(--ink); background: #fff; }
+  header { border-bottom: 1px solid var(--line); padding: 14px 18px; display: flex; align-items: center; gap: 10px; position: sticky; top: 0; background: #fff; z-index: 5; }
+  .logo { font: 800 24px/1 Georgia, serif; letter-spacing: -0.5px; }
+  .logo span { color: var(--brand); }
+  nav { margin-left: auto; color: var(--muted); font-size: 14px; display: flex; gap: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 0 18px 60px; }
+  .kicker { color: var(--brand); font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; margin: 22px 0 6px; }
+  h1 { font: 800 30px/1.15 Georgia, serif; margin: 0 0 10px; }
+  .byline { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  .hero { border-radius: 10px; height: 210px; background: linear-gradient(135deg, #a9c7d8 0%, #6f9bb4 45%, #3d6680 100%); position: relative; overflow: hidden; margin-bottom: 18px; }
+  .hero::after { content: ""; position: absolute; left: -10%; right: -10%; bottom: -40px; height: 120px; background: #2f4d3f; border-radius: 50% 50% 0 0; }
+  p { margin: 0 0 16px; }
+  .more { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 14px; }
+  .more h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
+  .card { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .thumb { width: 84px; height: 64px; border-radius: 6px; flex: none; }
+  .card b { display: block; font-size: 16px; line-height: 1.3; }
+  .card small { color: var(--muted); }
+
+  /* Ad styling. The class names and ids are the usual ad-network patterns. */
+  .adsbygoogle, .sticky-ad, [id^="div-gpt-ad-"], #taboola-below-article-thumbnails, #top-banner-ad {
+    display: block; border-radius: 10px; margin: 18px 0; overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif; color: #fff; text-align: center;
+  }
+  .ad-label { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; padding-top: 10px; }
+  .ad-title { display: block; font-size: 22px; font-weight: 800; padding: 6px 14px 4px; }
+  .ad-cta { display: inline-block; margin: 10px 0 16px; padding: 8px 18px; border-radius: 999px; background: #fff; color: #111; font-weight: 700; font-size: 14px; }
+  #top-banner-ad { background: linear-gradient(90deg, #ff3d6e, #ff8a00); margin: 0; border-radius: 0; }
+  .adsbygoogle { background: linear-gradient(135deg, #5b2bff, #00c2ff); min-height: 160px; }
+  [id^="div-gpt-ad-"] { background: linear-gradient(135deg, #00a86b, #c6f000); min-height: 150px; }
+  .sticky-ad { background: linear-gradient(135deg, #111, #444); min-height: 120px; }
+  #taboola-below-article-thumbnails { background: #fff4c2; color: #3a2a00; border: 1px solid #f0d36b; text-align: left; padding: 0 14px 6px; }
+  #taboola-below-article-thumbnails .ad-label { color: #8a6a00; }
+  #taboola-below-article-thumbnails .ad-title { padding-left: 0; font-size: 18px; }
+  .popup-ad { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10; }
+  .popup-ad .sticky-ad { margin: 0; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+</style>
+</head>
+<body>
+<div id="top-banner-ad"><span class="ad-label">Annonce</span><span class="ad-title">MEGA UDSALG – KUN I DAG!</span><span class="ad-cta">Køb nu</span></div>
+<header><div class="logo">Nyheds<span>brisen</span></div><nav><span>Indland</span><span>Kultur</span><span>Sport</span></nav></header>
+<main>
+  <div class="kicker">Natur</div>
+  <h1>Vinterbadere indtager stranden før solopgang</h1>
+  <div class="byline">Af redaktionen · 6 min. læsning</div>
+  <div class="hero" aria-hidden="true"></div>
+  <p>Klokken er lidt over seks, og termometeret viser to grader. Alligevel står tyve mennesker i kø ved badebroen, pakket ind i store frakker og strikhuer.</p>
+  <ins class="adsbygoogle"><span class="ad-label">Annonce</span><span class="ad-title">Vind en ny telefon!</span><span class="ad-cta">Deltag her</span></ins>
+  <p>»Det handler om at komme ud og mærke dagen, før den rigtigt begynder,« siger en af de faste gæster, mens hun lægger håndklædet til rette på bænken.</p>
+  <p>Klubben er vokset fra en håndfuld medlemmer til flere hundrede på få år, og nu overvejer kommunen at forlænge broen.</p>
+  <div id="div-gpt-ad-1702034-2"><span class="ad-label">Annonce</span><span class="ad-title">Spar 70 % på rejser</span><span class="ad-cta">Se tilbud</span></div>
+  <p>Efter dukkerten venter saunaen, kaffe fra termokanden og en snak om vejret, som altid er det første emne, uanset årstid.</p>
+  <div id="taboola-below-article-thumbnails"><span class="ad-label">Sponsoreret</span><span class="ad-title">Læger hader dette ene simple trick</span></div>
+  <div class="more">
+    <h2>Mest læste</h2>
+    <div class="card"><div class="thumb" style="background:#d9c3a5"></div><div><b>Bageriet der åbner før alle andre</b><small>Lokalt · 3 min.</small></div></div>
+    <div class="card"><div class="thumb" style="background:#a5c4d9"></div><div><b>Sådan får du mere ud af vinterlyset</b><small>Livsstil · 4 min.</small></div></div>
+    <div class="card"><div class="thumb" style="background:#b9d9a5"></div><div><b>Fem gåture langs kysten i januar</b><small>Natur · 5 min.</small></div></div>
+  </div>
+</main>
+<div class="popup-ad"><div class="sticky-ad"><span class="ad-label">Annonce</span><span class="ad-title">Du er vores 1.000.000. besøgende!</span><span class="ad-cta">Hent præmie</span></div></div>
+</body>
+</html>
